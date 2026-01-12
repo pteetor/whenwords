@@ -1,5 +1,7 @@
 # whenwords: An Open Source Library Without Code
 
+**Note**: This was originally sourced feom https://github.com/dbreunig/whenwords.
+
 Today I'm releasing [`whenwords`](https://github.com/dbreunig/whenwords), a relative time formatting library that contains _no code_.
 
 `whenwords` delivers the following functions:
